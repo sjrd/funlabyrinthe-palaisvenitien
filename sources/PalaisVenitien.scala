@@ -259,9 +259,14 @@ class Button15(using ComponentInit) extends PushButton {
 class MessageTransporter(using ComponentInit) extends Transporter {
   var message: String = ""
 
+  @noinspect
+  var messageShown: Boolean = false
+
   override def execute(context: ExecuteContext): Unit = {
     import context.*
-    player.showMessageOnce(message)
+    if !messageShown then
+      player.showMessage(message)
+      messageShown = true
     super.execute(context)
   }
 }
