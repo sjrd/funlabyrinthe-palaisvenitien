@@ -1,0 +1,191 @@
+{
+  "players": [ "player", ],
+  "additionalComponents": {
+    "map1": "com.funlabyrinthe.mazes.Map",
+    "messageTransporter1": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter2": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter3": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter4": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter5": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter6": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter7": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "messageTransporter8": "user.jpauldoe.palaisvenitien.MessageTransporter",
+    "transporter1": "com.funlabyrinthe.mazes.std.Transporter",
+    "transporter2": "com.funlabyrinthe.mazes.std.Transporter",
+  },
+  "components": {
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button10": {
+      "editVisualTag": "10",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button11": {
+      "editVisualTag": "11",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button12": {
+      "editVisualTag": "12",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button13": {
+      "editVisualTag": "13",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button14": {
+      "editVisualTag": "14",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button15": {
+      "editVisualTag": "15",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button3": {
+      "editVisualTag": "3",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button6": {
+      "editVisualTag": "6",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:button7": {
+      "editVisualTag": "7",
+    },
+    "com.funlabyrinthe.core.Core:player:com.funlabyrinthe.mazes.Player": {
+      "position": [
+        [
+          "com.funlabyrinthe.core.AdditionalComponents:map1",
+          [ 17, 7, 0, ],
+        ],
+      ],
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:map1": {
+      "map": {
+        "dimensions": [ 35, 28, 2, ],
+        "palette": [
+          [ "com.funlabyrinthe.mazes.Mazes:wall", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:water", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:grass", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:grass", "com.funlabyrinthe.mazes.Mazes:upStairs", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:grass", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:goldenKey", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:grass", "com.funlabyrinthe.core.AdditionalComponents:transporter2", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "user.sjrd.emptyfields.EmptyFields:emptyField", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "com.funlabyrinthe.mazes.Mazes:grass", "com.funlabyrinthe.mazes.Mazes:downStairs", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+          [ "user.jpauldoe.palaisvenitien.PalaisVenitien:waterOutside", "com.funlabyrinthe.mazes.Mazes:noEffect", "com.funlabyrinthe.mazes.Mazes:noTool", "com.funlabyrinthe.mazes.Mazes:noObstacle", ],
+        ],
+        "map": [
+          [
+            [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 0, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 0, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 2, 0, 0, ],
+            [ 0, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 3, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 2, 2, 2, 0, 2, 0, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 4, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 5, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 3, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ],
+          ],
+          [
+            [ 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 0, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 0, 2, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 0, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 6, 6, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 6, 6, 6, 6, 6, 6, 6, 0, 2, 2, 2, 2, 2, 0, 6, 6, 6, 6, 6, 6, 6, 0, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 0, 0, 0, 0, 2, 0, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 7, 2, 0, ],
+            [ 0, 2, 0, 2, 2, 2, 2, 2, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 2, 2, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 2, 0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 0, 2, 0, 2, 7, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 0, ],
+            [ 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, ],
+            [ 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, ],
+            [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ],
+          ],
+        ],
+        "outside": [ 8, 6, ],
+      },
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter1": {
+      "editVisualTag": "C1",
+      "message": "Tu es dans le premier des huit segments. Bonne chance !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter2": {
+      "editVisualTag": "C2",
+      "message": "Te voici dans le second segment. Il reste encore pas mal de chemin !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter3": {
+      "editVisualTag": "C3",
+      "message": "Te voici dans le troisième segment. Courage !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter4": {
+      "editVisualTag": "C4",
+      "message": "Te voici dans le quatrième segment. Ça se corse !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter5": {
+      "editVisualTag": "C5",
+      "kind": "Previous",
+      "message": "Te voici dans le cinquième segment. C'est ici que tu trouveras la première clé d'or !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter6": {
+      "editVisualTag": "C6",
+      "message": "Te voici dans le sixième segment. C'est ici que tu peux trouver la deuxième clé d'or !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter7": {
+      "editVisualTag": "C7",
+      "kind": "Previous",
+      "message": "Te voici dans le septième segment. On voit poindre le bout du tunel !",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:messageTransporter8": {
+      "editVisualTag": "C8",
+      "message": "Enfin ! Te voici dans le huitième segment. Le dernier, mais pas le plus facile !",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch1": {
+      "editVisualTag": "1",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch2": {
+      "editVisualTag": "2",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch4": {
+      "editVisualTag": "4",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch5": {
+      "editVisualTag": "5",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch8": {
+      "editVisualTag": "8",
+    },
+    "user.jpauldoe.palaisvenitien.PalaisVenitien:switch9": {
+      "editVisualTag": "9",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:transporter1": {
+      "editVisualTag": "1",
+    },
+    "com.funlabyrinthe.core.AdditionalComponents:transporter2": {
+      "editVisualTag": "2",
+      "kind": "Previous",
+    },
+  },
+}
